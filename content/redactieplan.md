@@ -53,6 +53,7 @@ Formaat: `- [status] Onderwerp | zoekwoord | product | waarom kansrijk`
 - [klaar 2026-11-28, artikel-6-zonnepanelen] 6 zonnepanelen: wat leveren ze op en is het genoeg? | 6 zonnepanelen | zonnepanelen | zoekdata (pos. 23,5), instappakket
 - [open] Let op: artikel-hoeveel-zonnepanelen-nodig rekent met 0,85-0,9 kWh per Wp; PVGIS geeft ~1,03 voor West-Brabant (zuid 35°). Bij onderhoud bijwerken | onderhoud | zonnepanelen | consistentie
 - [klaar 2026-11-29, artikel-zonnepanelen-op-het-noorden] Zonnepanelen op het noorden: heeft het zin? | zonnepanelen noorden | zonnepanelen | koopintentie, PVGIS
+- [klaar 2026-11-30, artikel-zonnepanelen-balkon-stekker] Zonnepanelen op je balkon (stekkerpanelen) | zonnepanelen balkon | zonnepanelen | Milieu Centraal + PVGIS
 ### Overig
 - [klaar (2026-10-01, artikel-netcongestie-west-brabant)] Netcongestie in West-Brabant: wat betekent het voor jouw huis | netcongestie West-Brabant | batterij | lokaal, weinig concurrentie
 - [klaar (2026-10-02, artikel-warmtepomp-bij-vorst)] Warmtepomp bij vorst: werkt hij nog en wat kost het | warmtepomp vorst | warmtepomp | seizoensvraag oktober–februari
