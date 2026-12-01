@@ -1,10 +1,11 @@
 title: Thuisbatterij van 15 of 16 kWh: wanneer kies je een grote batterij?
-seo_title: Thuisbatterij 15 of 16 kWh: wanneer zinvol? | Voltwijk
-description: Thuisbatterij van 15 of 16 kWh: voor wie loont een grote batterij, wat is het verschil met 10 kWh en waarom het vermogen net zo belangrijk is als de kWh.
+seo_title: 15 kWh thuisbatterij of 16 kWh: wanneer zinvol? | Voltwijk
+description: 15 kWh thuisbatterij of 16 kWh: voor wie loont een grote batterij, wat is het verschil met 10 kWh en waarom het vermogen net zo belangrijk is als de kWh.
 category: Thuisbatterij
 product: batterij
 image: foto-2800832
 date: 2026-10-04
+updated: 2026-12-01
 lead: Een thuisbatterij van 15 of 16 kWh is zinvol als je 's avonds en 's nachts veel stroom gebruikt en genoeg zonnestroom overhoudt om hem te vullen, of als je met een dynamisch contract slim wilt laden. Denk aan huishoudens met een warmtepomp, veel panelen of een groot gezin. Zonder die situatie is 10 kWh vaak genoeg.
 summary: Een grote batterij loont als je avond- en nachtverbruik boven de 9 à 10 kWh ligt || Je hebt genoeg zonne-overschot of een dynamisch contract nodig om hem regelmatig te vullen || Kies het vermogen mee: een grote batterij met een klein vermogen kan zijn energie niet snel genoeg kwijt || Bij Voltwijk: 16 kWh met 5 kW (1-fase) € 5.000 of met 8 kW (3-fase) € 5.850, excl. btw en inclusief installatie
 sources: Milieu Centraal – Thuisbatterij|https://www.milieucentraal.nl/energie-besparen/zonnepanelen/thuisbatterij-zonne-energie-opslaan/ || Consumentenbond – Dynamisch energiecontract|https://www.consumentenbond.nl/energie-vergelijken/dynamisch-energiecontract || Rijksoverheid – Salderingsregeling|https://www.rijksoverheid.nl/themas/klimaat-milieu-en-natuur/energie-thuis/salderingsregeling
