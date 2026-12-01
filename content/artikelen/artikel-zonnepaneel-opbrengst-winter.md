@@ -5,10 +5,10 @@ category: Zonnepanelen
 product: zonnepanelen
 image: foto-433308
 date: 2026-10-11
-updated: 2026-11-24
+updated: 2026-12-01
 lead: In december en januari levert een zonnepaneel maar een paar procent van zijn jaaropbrengst. Voor een gangbaar paneel van rond de 400 tot 440 Wp is dat gemiddeld ongeveer een kwart tot een halve kWh per dag. In de zomer is dat vele malen meer.
 summary: December levert ongeveer 2 procent van de jaaropbrengst, januari ongeveer 2 à 3 procent || Een paneel van rond de 400 Wp levert in december en januari gemiddeld grofweg 0,2 tot 0,5 kWh per dag || Het zomerhalfjaar (april tot en met september) is goed voor ongeveer 70 procent van de jaaropbrengst || Kou is niet het probleem; korte dagen, een lage zon en bewolking zijn dat wel
-sources: Zonvolt: opbrengst zonnepanelen per maand|https://zonvolt.nl/zonnepanelen/opbrengst-zonnepanelen-per-maand/ || Zon-nl: opbrengst zonnepanelen 2026|https://zon-nl.nl/kennisbank/opbrengst-zonnepanelen || Zonwijzer: opbrengst zonnepanelen|https://zonwijzer.com/opbrengst-zonnepanelen/ || ZPN: opbrengst zonnepanelen per maand|https://zpn.nl/opbrengst-zonnepanelen-per-maand/ || Zonnig: hoeveel kWh levert een zonnepaneel per dag in de winter?|https://www.zonnig.nl/kennisbank/hoeveel-kwh-levert-een-zonnepaneel-per-dag-in-de-winter/ || SolarNRG: koud winterweer en het rendement van zonnepanelen|https://solarnrg.nl/blog/hoe-be%C3%AFnvloedt-koud-winterweer-het-rendement-van-jouw-zonnepanelen/
+sources: Europese Commissie (JRC): PVGIS|https://re.jrc.ec.europa.eu/pvg_tools/en/ || Zonvolt: opbrengst zonnepanelen per maand|https://zonvolt.nl/zonnepanelen/opbrengst-zonnepanelen-per-maand/ || Zon-nl: opbrengst zonnepanelen 2026|https://zon-nl.nl/kennisbank/opbrengst-zonnepanelen || Zonwijzer: opbrengst zonnepanelen|https://zonwijzer.com/opbrengst-zonnepanelen/ || ZPN: opbrengst zonnepanelen per maand|https://zpn.nl/opbrengst-zonnepanelen-per-maand/ || Zonnig: hoeveel kWh levert een zonnepaneel per dag in de winter?|https://www.zonnig.nl/kennisbank/hoeveel-kwh-levert-een-zonnepaneel-per-dag-in-de-winter/ || SolarNRG: koud winterweer en het rendement van zonnepanelen|https://solarnrg.nl/blog/hoe-be%C3%AFnvloedt-koud-winterweer-het-rendement-van-jouw-zonnepanelen/
 ---
 Wie zonnepanelen heeft, ziet het elk jaar gebeuren: in juni draait de omvormer op volle toeren, in december komt hij nauwelijks op gang. Maar hoeveel levert een zonnepaneel in de winter nu echt op? En wat betekent dat voor je energierekening, zeker nu salderen op 1 januari 2027 stopt?
 
@@ -49,6 +49,20 @@ Aannames:
 Dat past bij wat andere bronnen noemen: een paneel van rond de 400 Wp levert in december en januari gemiddeld grofweg **0,2 tot 0,5 kWh per dag**. Op een heldere, koude winterdag kan het meer zijn, op een grijze, regenachtige dag veel minder.
 
 Heb je tien panelen, dan wek je in december in dit voorbeeld dus ongeveer 2,5 kWh per dag op. Dat is minder dan wat een gemiddeld huishouden op een winterdag gebruikt.
+
+## Wat zegt PVGIS voor West-Brabant?
+
+Ter controle hebben we de winteropbrengst ook berekend met **PVGIS**, het rekenmodel voor zonnepanelen van het Joint Research Centre van de Europese Commissie. PVGIS rekent met satellietmetingen van de zonnestraling over 2005 tot en met 2023. Uitgangspunten: regio Breda, een dak van 35 graden op het zuiden, 14% systeemverlies en geen schaduw. Voor één paneel van 470 Wp komt PVGIS gemiddeld uit op:
+
+| Maand | Per paneel per maand | Per paneel per dag (gemiddeld) |
+|---|---|---|
+| November | ongeveer 20 kWh | ongeveer 0,67 kWh |
+| December | ongeveer 14 kWh | ongeveer 0,45 kWh |
+| Januari | ongeveer 17 kWh | ongeveer 0,55 kWh |
+| Februari | ongeveer 25 kWh | ongeveer 0,88 kWh |
+| Ter vergelijking: juni | ongeveer 59 kWh | ongeveer 1,98 kWh |
+
+PVGIS komt dus iets hoger uit dan het rekenvoorbeeld hierboven. Dat komt deels doordat het paneel groter is (470 tegen 440 Wp), en deels doordat PVGIS uitgaat van een ideaal dak zonder schaduw of vervuiling. Met schaduw, vuil of een minder gunstig dak valt de opbrengst in de praktijk lager uit. Het beeld blijft hetzelfde: in december en januari levert een paneel gemiddeld maar een halve kWh per dag of minder. Volgens PVGIS is december met ongeveer 2,9% van de jaaropbrengst de zwakste maand. De opbrengst per plaats in de regio vind je in [opbrengst zonnepanelen in Breda en omgeving](/artikel-opbrengst-zonnepanelen-west-brabant).
 
 ## Waarom leveren zonnepanelen in de winter zo weinig op?
 
