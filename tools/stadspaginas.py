@@ -276,7 +276,7 @@ def ps_titel(p, stad):
     n, st = P[p]['naam'], stad_toon(stad)
     opts = {'thuisbatterij': [f'Thuisbatterij {st} – vanaf {eur(VANAF)} | Voltwijk', f'Thuisbatterij {st} – vanaf {eur(VANAF)}', f'Thuisbatterij {st} | Voltwijk'],
             'zonnepanelen': [f'Zonnepanelen {st} – vanaf € 3.450 | Voltwijk', f'Zonnepanelen {st} – vanaf € 3.450', f'Zonnepanelen {st} | Voltwijk'],
-            'airco': [f'Airco {st} – vanaf € 1.750 excl. btw incl. installatie', f'Airco {st} – vanaf € 1.750 excl. btw | Voltwijk', f'Airco {st} | Voltwijk'],
+            'airco': [f'Airco plaatsen {st} – vanaf € 1.750 excl. btw | Voltwijk', f'Airco plaatsen {st} – vanaf € 1.750 excl. btw', f'Airco plaatsen in {st} | Voltwijk', f'Airco {st} | Voltwijk'],
             'warmtepomp': [f'Warmtepomp {st} – vanaf € 8.650 excl. btw | Voltwijk', f'Warmtepomp {st} – vanaf € 8.650 excl. btw', f'Warmtepomp {st} | Voltwijk']}[p]
     for t in opts:
         if len(t) <= 60: return t

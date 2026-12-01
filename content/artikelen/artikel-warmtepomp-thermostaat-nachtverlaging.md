@@ -70,8 +70,8 @@ Q: Hoeveel graden moet de verwarming 's nachts bij een warmtepomp?
 A: Volgens Milieu Centraal zet je de thermostaat 's nachts niet lager bij vloerverwarming, een bodemwarmtepomp of een goed geïsoleerd huis met wtw. Bij redelijke isolatie 1 graad lager, bij matige isolatie 2 graden lager. Dus bij 20 graden overdag 's nachts 18 tot 20 graden.
 Q: Welke nachttemperatuur bij een hybride warmtepomp?
 A: Hetzelfde principe: houd het verschil klein, hooguit 1 tot 2 graden. Bij een grote nachtverlaging moet het huis 's ochtends snel opwarmen en springt de cv-ketel eerder bij, waardoor je meer gas verbruikt.
-Q: Welke temperatuur bij vloerverwarming 's nachts?
-A: Bij vloerverwarming laat je de thermostaat het liefst gewoon staan. Ga in elk geval niet onder de 17 of 18 graden, anders duurt het opwarmen te lang.
+Q: Vloerverwarming 's nachts lager zetten of niet?
+A: Liever niet. Bij vloerverwarming laat je de thermostaat het liefst gewoon staan. Ga in elk geval niet onder de 17 of 18 graden, anders duurt het opwarmen te lang.
 Q: Wat doe ik met mijn warmtepomp als ik op vakantie ga?
 A: Ben je een paar dagen of langer weg, zet de thermostaat dan op 15 graden, zet de radiatorknoppen in alle ruimtes open, laat de binnendeuren open en zet mechanische ventilatie op de laagste stand.
 Q: Werkt mijn slimme thermostaat met een warmtepomp?
