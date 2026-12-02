@@ -55,6 +55,7 @@ Formaat: `- [status] Onderwerp | zoekwoord | product | waarom kansrijk`
 - [klaar 2026-11-29, artikel-zonnepanelen-op-het-noorden] Zonnepanelen op het noorden: heeft het zin? | zonnepanelen noorden | zonnepanelen | koopintentie, PVGIS
 - [klaar 2026-11-30, artikel-zonnepanelen-balkon-stekker] Zonnepanelen op je balkon (stekkerpanelen) | zonnepanelen balkon | zonnepanelen | Milieu Centraal + PVGIS
 - [klaar 2026-12-01, onderhoud artikel-zonnepaneel-opbrengst-winter] PVGIS-tabel per dag toegevoegd (zoekdata: "hoeveel kwh levert een zonnepaneel per dag in de winter", 15 vertoningen, pos. 25)
+- [klaar 2026-12-02, artikel-tijdsafhankelijke-nettarieven-2029] Tijdsafhankelijke nettarieven vanaf 2029 | tijdsafhankelijke nettarieven | batterij | actueel, ACM ontwerpbesluit; bijwerken na definitief besluit begin 2027
 ### Overig
 - [klaar (2026-10-01, artikel-netcongestie-west-brabant)] Netcongestie in West-Brabant: wat betekent het voor jouw huis | netcongestie West-Brabant | batterij | lokaal, weinig concurrentie
 - [klaar (2026-10-02, artikel-warmtepomp-bij-vorst)] Warmtepomp bij vorst: werkt hij nog en wat kost het | warmtepomp vorst | warmtepomp | seizoensvraag oktober–februari
@@ -77,7 +78,7 @@ Formaat: `- [status] Onderwerp | zoekwoord | product | waarom kansrijk`
 - [klaar (2026-10-01, artikel-stroomstoring-zonnepanelen-thuisbatterij)] Stroomstoring in je wijk: wat gebeurt er met je zonnepanelen en batterij | stroomstoring zonnepanelen | zonnepanelen | nieuwsgevoelig, vult noodstroom-artikel aan
 - [klaar (2026-10-08, artikel-jaarafrekening-einde-salderen (andere sessie))] Jaarafrekening na het einde van salderen: zo controleer je de splitsing 2026/2027 | jaarafrekening salderen 2027 | zonnepanelen | piekt jan–mrt 2027, praktische vraag
 - [klaar (2026-10-08, artikel-vast-contract-einde-salderen (andere sessie))] Vast energiecontract en einde salderen: mag je leverancier de voorwaarden wijzigen? | vast contract salderen 2027 | zonnepanelen | ACM-regels, veel onzekerheid bij consumenten
-- [open] Definitieve nettarieven 2027 Enexis: wat betaal je per aansluiting | nettarieven 2027 enexis | meterkast | zodra ACM in december de tarieven vaststelt
+- [open, 2026-12-02: ACM heeft 2027 vastgesteld (27-11), Enexis-bedragen 2027 nog niet online] Definitieve nettarieven 2027 Enexis: wat betaal je per aansluiting | nettarieven 2027 enexis | meterkast | zodra ACM in december de tarieven vaststelt
 - [klaar (2026-10-09, artikel-aansluiting-verzwaren-kosten)] Aansluiting verkleinen of vergroten (1x25A, 3x25A, 3x35A): wat kost het per jaar | aansluiting verzwaren kosten | meterkast | koopintentie, sluit aan op stijgende nettarieven
 - [klaar (2026-10-01, artikel-negatieve-stroomprijs-zonnepanelen)] Negatieve stroomprijzen en zonnepanelen: omvormer afschakelen, hoe werkt dat? | negatieve stroomprijs zonnepanelen | zonnepanelen | groeit met dynamische contracten na 2027
 - [vervallen (2026-10-10): gedekt door lokale pagina's /zonnepanelen-etten-leur en /installateur-etten-leur] Zonnepanelen installeren in Etten-Leur: kosten, netbeheer en planning | zonnepanelen installeren etten-leur | zonnepanelen | staat bovenaan in zoekdata (lokaal)
