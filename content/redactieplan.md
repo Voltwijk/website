@@ -58,6 +58,7 @@ Formaat: `- [status] Onderwerp | zoekwoord | product | waarom kansrijk`
 - [klaar 2026-12-02, artikel-tijdsafhankelijke-nettarieven-2029] Tijdsafhankelijke nettarieven vanaf 2029 | tijdsafhankelijke nettarieven | batterij | actueel, ACM ontwerpbesluit; bijwerken na definitief besluit begin 2027
 - [klaar 2026-12-03, artikel-30-zonnepanelen] 30 zonnepanelen: opbrengst en voor wie | 30 zonnepanelen | zonnepanelen | zoekdata (pos. 29,8), PVGIS + RVO/Stedin
 - [klaar 2026-12-04, artikel-batterij-voor-zonnepanelen] Batterij voor zonnepanelen: hoe werkt het, hoe groot, zinvol? | batterij voor zonnepanelen | batterij | zoekdata (28 vertoningen, pos. 23,6 op product-batterij)
+- [klaar 2026-12-05, artikel-daikin-warmtepomp-instellen] Daikin warmtepomp instellen | daikin warmtepomp instellen | warmtepomp | zoekdata (pos. 7-14), Daikin-handleiding
 ### Overig
 - [klaar (2026-10-01, artikel-netcongestie-west-brabant)] Netcongestie in West-Brabant: wat betekent het voor jouw huis | netcongestie West-Brabant | batterij | lokaal, weinig concurrentie
 - [klaar (2026-10-02, artikel-warmtepomp-bij-vorst)] Warmtepomp bij vorst: werkt hij nog en wat kost het | warmtepomp vorst | warmtepomp | seizoensvraag oktober–februari
