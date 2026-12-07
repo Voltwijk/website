@@ -61,6 +61,7 @@ Formaat: `- [status] Onderwerp | zoekwoord | product | waarom kansrijk`
 - [klaar 2026-12-05, artikel-daikin-warmtepomp-instellen] Daikin warmtepomp instellen | daikin warmtepomp instellen | warmtepomp | zoekdata (pos. 7-14), Daikin-handleiding
 - [klaar 2026-12-06, artikel-aanvoertemperatuur-verwarming] Aanvoertemperatuur cv en warmtepomp | aanvoertemperatuur | warmtepomp | zoekdata (pos. 8), Milieu Centraal
 - [open, let op: 2026-12-06 geen bar-waarden van drinkwaterbedrijven gevonden] Waterdruk in huis en boiler
+- [klaar 2026-12-07, onderhoud artikel-warmtepomp-thermostaat-nachtverlaging] Sectie en FAQ "vloerverwarming 's nachts lager of niet" toegevoegd (zoekdata pos. 29)
 ### Overig
 - [klaar (2026-10-01, artikel-netcongestie-west-brabant)] Netcongestie in West-Brabant: wat betekent het voor jouw huis | netcongestie West-Brabant | batterij | lokaal, weinig concurrentie
 - [klaar (2026-10-02, artikel-warmtepomp-bij-vorst)] Warmtepomp bij vorst: werkt hij nog en wat kost het | warmtepomp vorst | warmtepomp | seizoensvraag oktober–februari
