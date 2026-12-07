@@ -5,6 +5,7 @@ category: Warmtepomp
 product: warmtepomp
 image: foto-12644994
 date: 2026-10-21
+updated: 2026-12-07
 lead: Bij een warmtepomp zet je de thermostaat 's nachts niet of maar een klein beetje lager. Een flinke nachtverlaging laat de warmtepomp 's ochtends hard werken, en dat kost meer energie dan het huis op temperatuur houden. Milieu Centraal adviseert: niet lager bij vloerverwarming of een goed geïsoleerd huis, en hooguit 1 tot 2 graden bij minder isolatie.
 summary: Een warmtepomp verwarmt met lager temperatuurwater en werkt daardoor langzamer dan een cv-ketel || Zet je de thermostaat 's nachts veel lager, dan kost het opwarmen in de ochtend meer energie dan de nacht doorstoken || Milieu Centraal: niet lager bij vloerverwarming, een bodemwarmtepomp of goede isolatie met wtw; 1 graad lager bij redelijke en 2 graden bij matige isolatie || Ben je een paar dagen of langer weg, dan kan de thermostaat wel naar 15 graden
 sources: Milieu Centraal: slim verwarmen met een warmtepomp|https://www.milieucentraal.nl/energie-besparen/duurzaam-verwarmen-en-koelen/slim-verwarmen-met-een-warmtepomp/ || Milieu Centraal: bespaartips verwarming|https://www.milieucentraal.nl/energie-besparen/duurzaam-verwarmen-en-koelen/bespaartips-verwarming/ || Milieu Centraal: vloerverwarming|https://www.milieucentraal.nl/energie-besparen/duurzaam-verwarmen-en-koelen/vloerverwarming/ || Consumentenbond: energie besparen met verwarming|https://www.consumentenbond.nl/energie-vergelijken/energie-besparen-verwarming
@@ -32,6 +33,20 @@ Milieu Centraal geeft voor warmtepompen dit advies voor de nacht:
 Bij vloerverwarming geldt dat extra sterk. Vloerverwarming warmt traag op, zeker in een gegoten dekvloer. Ook de Consumentenbond raadt bij vloer- of wandverwarming aan om 's nachts niet onder de 17 of 18 graden te gaan.
 
 Hoe de warmtepomp zijn watertemperatuur aanpast aan het weer, lees je in [warmtepomp stooklijn instellen](/artikel-warmtepomp-stooklijn-instellen).
+
+## Vloerverwarming 's nachts lager of niet, ook met een cv-ketel?
+
+Ook als je vloerverwarming hebt met een gewone cv-ketel, geldt een ander advies dan bij radiatoren:
+
+| Situatie | Advies voor de nacht volgens Milieu Centraal |
+|---|---|
+| Cv-ketel met gewone radiatoren | thermostaat op 15 graden |
+| Vloerverwarming (met cv-ketel of warmtepomp) | niet lager dan 17 of 18 graden, anders duurt het opwarmen te lang |
+| Volledig elektrische warmtepomp | 17 tot 18 graden, of liever helemaal niet verlagen |
+
+Op de pagina over vloerverwarming is Milieu Centraal nog stelliger: vloerverwarming warmt (veel) trager op dan radiatoren, dus kun je de temperatuur 's nachts beter niet verlagen. Doe je dat wel, dan duurt het 's ochtends te lang voordat het prettig warm is.
+
+Kort gezegd: heb je vloerverwarming, verlaag dan 's nachts hooguit een klein beetje, en ga niet onder de 17 graden.
 
 ## En overdag, als je niet thuis bent?
 
@@ -76,3 +91,5 @@ Q: Wat doe ik met mijn warmtepomp als ik op vakantie ga?
 A: Ben je een paar dagen of langer weg, zet de thermostaat dan op 15 graden, zet de radiatorknoppen in alle ruimtes open, laat de binnendeuren open en zet mechanische ventilatie op de laagste stand.
 Q: Werkt mijn slimme thermostaat met een warmtepomp?
 A: Niet altijd. Een slimme thermostaat voor een cv-ketel is vaak niet geschikt voor een warmtepomp. Bij een warmtepomp hoort een thermostaat die zo constant mogelijk stookt en zelf bepaalt wanneer hij begint met opwarmen.
+Q: Vloerverwarming 's nachts lager of niet?
+A: Liever niet, of hooguit een beetje. Volgens Milieu Centraal warmt vloerverwarming traag op; zet de thermostaat 's nachts niet lager dan 17 of 18 graden, ook als je een cv-ketel hebt.
