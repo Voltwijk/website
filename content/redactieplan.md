@@ -58,6 +58,7 @@ Formaat: `- [status] Onderwerp | zoekwoord | product | waarom kansrijk`
 - [klaar 2026-12-02, artikel-tijdsafhankelijke-nettarieven-2029] Tijdsafhankelijke nettarieven vanaf 2029 | tijdsafhankelijke nettarieven | batterij | actueel, ACM ontwerpbesluit; bijwerken na definitief besluit begin 2027
 - [klaar 2026-12-03, artikel-30-zonnepanelen] 30 zonnepanelen: opbrengst en voor wie | 30 zonnepanelen | zonnepanelen | zoekdata (pos. 29,8), PVGIS + RVO/Stedin
 - [klaar 2026-12-04, artikel-batterij-voor-zonnepanelen] Batterij voor zonnepanelen: hoe werkt het, hoe groot, zinvol? | batterij voor zonnepanelen | batterij | zoekdata (28 vertoningen, pos. 23,6 op product-batterij)
+- [klaar 2026-12-08, artikel-12-zonnepanelen] 12 zonnepanelen: opbrengst, voor wie, wat zit er bij de installatie | 12 zonnepanelen (inclusief montage) | zonnepanelen | zoekdata (63 vertoningen, pos. 38-55), PVGIS + Stedin/RVO/Belastingdienst
 - [klaar 2026-12-05, artikel-daikin-warmtepomp-instellen] Daikin warmtepomp instellen | daikin warmtepomp instellen | warmtepomp | zoekdata (pos. 7-14), Daikin-handleiding
 - [klaar 2026-12-06, artikel-aanvoertemperatuur-verwarming] Aanvoertemperatuur cv en warmtepomp | aanvoertemperatuur | warmtepomp | zoekdata (pos. 8), Milieu Centraal
 - [open, let op: 2026-12-06 geen bar-waarden van drinkwaterbedrijven gevonden] Waterdruk in huis en boiler
@@ -104,7 +105,7 @@ Formaat: `- [status] Onderwerp | zoekwoord | product | waarom kansrijk`
 - [klaar (2026-10-17, artikel-hagelschade-zonnepanelen)] Hagelschade aan zonnepanelen: wat te doen en hoe herken je microcracks? | hagelschade zonnepanelen | zonnepanelen | seizoens-/nieuwsgevoelig na hagelbuien
 - [klaar (2026-10-18, artikel-thuisbatterij-verzekering)] Thuisbatterij en je woonverzekering: melden en dekking | thuisbatterij verzekering | batterij | vervolgvraag, sluit aan op brandveiligheid
 - [klaar (2026-10-08, artikel-multi-split-airco (andere sessie))] Multi-split airco: wanneer kies je één buitenunit voor meerdere kamers? | multi split airco | airco | koopintentie, verdieping op split-airco-artikel
-- [open] Airco binnenunit kiezen: wandmodel, vloermodel of cassette | airco binnenunit soorten | airco | vergelijkingsvraag, weinig Nederlandse consumentenuitleg
+- [vervalt: al behandeld in artikel-split-airco (tabel binnenunits)] Airco binnenunit kiezen: wandmodel, vloermodel of cassette | airco binnenunit soorten | airco | vergelijkingsvraag, weinig Nederlandse consumentenuitleg
 - [klaar (2026-10-19, artikel-inlaatcombinatie-boiler-lekt)] Inlaatcombinatie boiler lekt: normaal of niet? | inlaatcombinatie lekt | boiler | concrete probleemvraag, veel gezocht
 - [klaar (2026-10-08, artikel-waterhardheid-west-brabant (andere sessie))] Waterhardheid en je boiler of warmtepomp in West-Brabant | waterhardheid west-brabant | boiler | lokaal, weinig concurrentie
 - [klaar (2026-10-08, artikel-thuisbatterij-bij-solaredge)] Thuisbatterij bij SolarEdge: welke opties | solaredge thuisbatterij (4.400/mnd) | batterij | gat: SERP vol webshops, geen installateursuitleg
@@ -119,7 +120,7 @@ Formaat: `- [status] Onderwerp | zoekwoord | product | waarom kansrijk`
 - [klaar (2026-10-21, artikel-warmtepomp-thermostaat-nachtverlaging)] Thermostaat bij een warmtepomp: waarom constant beter is dan nachtverlaging | warmtepomp thermostaat instellen | warmtepomp | veelgestelde wintervraag
 - [klaar 2026-11-16, artikel-radiatoren-warmtepomp] Radiatoren geschikt maken voor een warmtepomp: groter, ventilatoren of LT-radiatoren | radiatoren warmtepomp | warmtepomp | koopintentie, sluit aan op stooklijn-artikel
 - [klaar 2026-11-24, artikel-zonnepanelen-opbrengst-per-maand] Zonnepanelen opbrengst per maand: zo verdeelt je jaaropbrengst zich na 2027 | opbrengst zonnepanelen per maand | zonnepanelen | veel gezocht, sluit aan op winterartikel
-- [open] Laadpaal thuis laten installeren: wat komt erbij kijken? | elektrische laadpaal thuis | laadpaal | staat bovenaan in zoekdata (positie 26)
+- [vervalt: al behandeld in artikel-laadpaal-thuis-kosten-installatie] Laadpaal thuis laten installeren: wat komt erbij kijken? | elektrische laadpaal thuis | laadpaal | staat bovenaan in zoekdata (positie 26)
 - [klaar (2026-10-22, artikel-boiler-vakantie-uitzetten)] Boiler op vakantie: aan laten staan of uitzetten? | boiler uitzetten vakantie | boiler | seizoensvraag (kerst/zomer), RIVM-advies
 - [open] Warmtepomp tapwatertemperatuur instellen: 50, 55 of 60 graden? | warmtepomp tapwater temperatuur | warmtepomp | praktische instelvraag, sluit aan op legionella-artikel
 - [klaar (2026-10-26, artikel-van-gas-naar-inductie-koken)] Van gas naar inductie koken: wat kost het en wat bespaar je? | overstappen inductie kosten | meterkast | koopintentie, sluit aan op inductie-meterkastartikel
