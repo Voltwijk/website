@@ -1,11 +1,11 @@
-title: Hoeveel kWh levert een zonnepaneel in de winter?
-seo_title: Opbrengst zonnepanelen in de winter, per dag | Voltwijk
-description: Hoeveel kWh levert een zonnepaneel in de winter? Opbrengst per dag en per maand in november tot februari, waarom het zo weinig is en wat je eraan hebt.
+title: Hoeveel kWh levert een zonnepaneel per dag in de winter en in december?
+seo_title: Opbrengst zonnepanelen per dag in december | Voltwijk
+description: Hoeveel kWh levert een zonnepaneel per dag in de winter? De gemiddelde opbrengst per dag in december, per maand tot februari en waarom het zo weinig is.
 category: Zonnepanelen
 product: zonnepanelen
 image: foto-433308
 date: 2026-10-11
-updated: 2026-12-01
+updated: 2026-12-08
 lead: In december en januari levert een zonnepaneel maar een paar procent van zijn jaaropbrengst. Voor een gangbaar paneel van rond de 400 tot 440 Wp is dat gemiddeld ongeveer een kwart tot een halve kWh per dag. In de zomer is dat vele malen meer.
 summary: December levert ongeveer 2 procent van de jaaropbrengst, januari ongeveer 2 à 3 procent || Een paneel van rond de 400 Wp levert in december en januari gemiddeld grofweg 0,2 tot 0,5 kWh per dag || Het zomerhalfjaar (april tot en met september) is goed voor ongeveer 70 procent van de jaaropbrengst || Kou is niet het probleem; korte dagen, een lage zon en bewolking zijn dat wel
 sources: Europese Commissie (JRC): PVGIS|https://re.jrc.ec.europa.eu/pvg_tools/en/ || Zonvolt: opbrengst zonnepanelen per maand|https://zonvolt.nl/zonnepanelen/opbrengst-zonnepanelen-per-maand/ || Zon-nl: opbrengst zonnepanelen 2026|https://zon-nl.nl/kennisbank/opbrengst-zonnepanelen || Zonwijzer: opbrengst zonnepanelen|https://zonwijzer.com/opbrengst-zonnepanelen/ || ZPN: opbrengst zonnepanelen per maand|https://zpn.nl/opbrengst-zonnepanelen-per-maand/ || Zonnig: hoeveel kWh levert een zonnepaneel per dag in de winter?|https://www.zonnig.nl/kennisbank/hoeveel-kwh-levert-een-zonnepaneel-per-dag-in-de-winter/ || SolarNRG: koud winterweer en het rendement van zonnepanelen|https://solarnrg.nl/blog/hoe-be%C3%AFnvloedt-koud-winterweer-het-rendement-van-jouw-zonnepanelen/

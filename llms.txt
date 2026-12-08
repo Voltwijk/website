@@ -44,6 +44,14 @@ Belangrijke feiten:
 - [Thuisbatterij op 1-fase](https://voltwijk.nl/artikel-thuisbatterij-1-fase-aansluiting)
 - [Thuisbatterij op 3-fase](https://voltwijk.nl/artikel-thuisbatterij-3-fase)
 - [Thuisbatterij laten installeren](https://voltwijk.nl/artikel-thuisbatterij-laten-installeren)
+- [Thuisbatterij van 10 kWh: voor wie is het genoeg?](https://voltwijk.nl/artikel-thuisbatterij-10-kwh)
+
+## Zonnepanelen
+
+- [6 zonnepanelen: opbrengst en is het genoeg?](https://voltwijk.nl/artikel-6-zonnepanelen)
+- [12 zonnepanelen: opbrengst en voor wie](https://voltwijk.nl/artikel-12-zonnepanelen)
+- [30 zonnepanelen: opbrengst en aansluiting](https://voltwijk.nl/artikel-30-zonnepanelen)
+- [Hoeveel kWh levert een zonnepaneel per dag in de winter en in december?](https://voltwijk.nl/artikel-zonnepaneel-opbrengst-winter)
 
 ## Salderen 2027
 
