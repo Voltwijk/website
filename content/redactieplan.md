@@ -59,6 +59,8 @@ Formaat: `- [status] Onderwerp | zoekwoord | product | waarom kansrijk`
 - [klaar 2026-12-03, artikel-30-zonnepanelen] 30 zonnepanelen: opbrengst en voor wie | 30 zonnepanelen | zonnepanelen | zoekdata (pos. 29,8), PVGIS + RVO/Stedin
 - [klaar 2026-12-04, artikel-batterij-voor-zonnepanelen] Batterij voor zonnepanelen: hoe werkt het, hoe groot, zinvol? | batterij voor zonnepanelen | batterij | zoekdata (28 vertoningen, pos. 23,6 op product-batterij)
 - [klaar 2026-12-08, artikel-12-zonnepanelen] 12 zonnepanelen: opbrengst, voor wie, wat zit er bij de installatie | 12 zonnepanelen (inclusief montage) | zonnepanelen | zoekdata (63 vertoningen, pos. 38-55), PVGIS + Stedin/RVO/Belastingdienst
+- [klaar 2026-12-09, artikel-24-zonnepanelen] 24 zonnepanelen: opbrengst, voor wie, 3-fase | 24 zonnepanelen inclusief montage | zonnepanelen | zoekdata (19 vertoningen, pos. 40), PVGIS + Stedin/RVO/Belastingdienst
+- [open] 18 en 4 zonnepanelen (zoekdata: 16 vertoningen elk, pos. 42-50) | 18 / 4 zonnepanelen inclusief montage | zonnepanelen | zelfde PVGIS-opzet; let op: 4 panelen valt onder ons minimum van 6
 - [klaar 2026-12-05, artikel-daikin-warmtepomp-instellen] Daikin warmtepomp instellen | daikin warmtepomp instellen | warmtepomp | zoekdata (pos. 7-14), Daikin-handleiding
 - [klaar 2026-12-06, artikel-aanvoertemperatuur-verwarming] Aanvoertemperatuur cv en warmtepomp | aanvoertemperatuur | warmtepomp | zoekdata (pos. 8), Milieu Centraal
 - [open, let op: 2026-12-06 geen bar-waarden van drinkwaterbedrijven gevonden] Waterdruk in huis en boiler
