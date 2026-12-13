@@ -128,7 +128,7 @@ Formaat: `- [status] Onderwerp | zoekwoord | product | waarom kansrijk`
 - [klaar 2026-11-24, artikel-zonnepanelen-opbrengst-per-maand] Zonnepanelen opbrengst per maand: zo verdeelt je jaaropbrengst zich na 2027 | opbrengst zonnepanelen per maand | zonnepanelen | veel gezocht, sluit aan op winterartikel
 - [vervalt: al behandeld in artikel-laadpaal-thuis-kosten-installatie] Laadpaal thuis laten installeren: wat komt erbij kijken? | elektrische laadpaal thuis | laadpaal | staat bovenaan in zoekdata (positie 26)
 - [klaar (2026-10-22, artikel-boiler-vakantie-uitzetten)] Boiler op vakantie: aan laten staan of uitzetten? | boiler uitzetten vakantie | boiler | seizoensvraag (kerst/zomer), RIVM-advies
-- [open] Warmtepomp tapwatertemperatuur instellen: 50, 55 of 60 graden? | warmtepomp tapwater temperatuur | warmtepomp | praktische instelvraag, sluit aan op legionella-artikel
+- [vervalt: al behandeld in artikel-warmtepomp-legionella] Warmtepomp tapwatertemperatuur instellen: 50, 55 of 60 graden? | warmtepomp tapwater temperatuur | warmtepomp | praktische instelvraag, sluit aan op legionella-artikel
 - [klaar (2026-10-26, artikel-van-gas-naar-inductie-koken)] Van gas naar inductie koken: wat kost het en wat bespaar je? | overstappen inductie kosten | meterkast | koopintentie, sluit aan op inductie-meterkastartikel
 - [klaar (2026-10-24, artikel-waterbesparende-douchekop)] Waterbesparende douchekop: hoeveel gas en water bespaar je echt? | waterbesparende douchekop besparing | boiler | veel gezocht, laagdrempelig
 - [klaar (2026-10-25, artikel-hoofdzekering-doorgebrand)] Hoofdzekering doorgebrand: zo herken je het en dit doe je | hoofdzekering doorgebrand | meterkast | probleemvraag, nationaal storingsnummer
@@ -137,7 +137,7 @@ Formaat: `- [status] Onderwerp | zoekwoord | product | waarom kansrijk`
 - [klaar (2026-11-10, artikel-elektra-oud-huis-bedrading)] Elektra in een oud huis: wanneer moet de bedrading vervangen worden? | oude bedrading vervangen | meterkast | koopmoment, sluit aan op meetrapport
 - [klaar (2026-11-06, artikel-bidirectioneel-laden-thuis)] Bidirectioneel laden (V2G/V2H): kan je auto je huis van stroom voorzien? | bidirectioneel laden thuis | laadpaal | groeiend onderwerp, sluit aan op OCPP 2.0.1
 - [open, let op: 2026-11-22 support-sites fabrikanten geblokkeerd] Laadpaal met simkaart, wifi of kabel: welke verbinding kies je? | laadpaal internetverbinding | laadpaal | praktische installatievraag
-- [open] Opbrengst zonnepanelen ineens lager: oorzaken en wat je kunt controleren | opbrengst zonnepanelen lager | zonnepanelen | probleemvraag, sluit aan op hagelschade en omvormer
+- [klaar 2026-12-13, artikel-opbrengst-zonnepanelen-lager] Opbrengst zonnepanelen ineens lager: oorzaken en wat je kunt controleren | opbrengst zonnepanelen lager | zonnepanelen | probleemvraag, sluit aan op hagelschade en omvormer
 - [klaar (2026-10-29, artikel-glas-glas-zonnepanelen)] Glas-glas zonnepanelen: voordelen, nadelen en wanneer kies je ervoor | glas-glas zonnepanelen | zonnepanelen | aankoopvraag, sluit aan op hagelbestendigheid
 - [klaar 2026-11-18, artikel-garantie-thuisbatterij-warmtepomp] Thuisbatterij garantie: wat dekt de fabrieksgarantie en wat niet? | thuisbatterij garantie | batterij | vervolgvraag op verzekeringsartikel (verzekering vs garantie)
 - [open] Stekkerbatterij of vaste thuisbatterij: verschillen in opbrengst, veiligheid en regels | stekkerbatterij of thuisbatterij | batterij | vergelijkingsvraag, sluit aan op plug-and-play-artikel
