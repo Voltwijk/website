@@ -1,15 +1,16 @@
-title: Batterij voor zonnepanelen: hoe werkt het, hoe groot moet hij zijn en is het zinvol?
-seo_title: Batterij voor zonnepanelen: hoe groot en zinvol? | Voltwijk
-description: Een batterij voor je zonnepanelen: hoe werkt het, hoe groot moet hij zijn, wat doet hij in de winter, en wat zegt Milieu Centraal over terugverdienen?
+title: Batterij voor zonnepanelen: prijs, hoe groot moet hij zijn en is het zinvol?
+seo_title: Batterij voor zonnepanelen: prijs en hoe groot | Voltwijk
+description: Wat kost een batterij voor zonnepanelen, hoe werkt hij, hoe groot moet hij zijn en wat zegt Milieu Centraal over terugverdienen? Met prijzen en tips.
 category: Thuisbatterij
 product: batterij
 image: batterij-installatie
 date: 2026-12-04
-lead: Een batterij voor zonnepanelen slaat de zonnestroom op die je overdag over hebt, zodat je die 's avonds en 's nachts zelf kunt gebruiken. Milieu Centraal adviseert om hem niet te groot te kiezen: hij moet je avond- en nachtverbruik dekken. In de winter leveren je panelen te weinig op om de batterij te vullen. En Milieu Centraal is eerlijk over het geld: een thuisbatterij verdien je op dit moment hoogstwaarschijnlijk niet terug. In dit artikel lees je hoe het werkt en wanneer een batterij voor jou wel zinvol kan zijn.
-summary: Een batterij slaat zonnestroom op die je overdag over hebt, voor gebruik in de avond en nacht || Kies hem volgens Milieu Centraal niet te groot: hij moet je avond- en nachtverbruik dekken; meet dat met een P1-meter || In de winter leveren de panelen te weinig op om de batterij te vullen || Volgens Milieu Centraal verdien je een thuisbatterij op dit moment hoogstwaarschijnlijk niet terug; er is geen rijkssubsidie
-sources: Milieu Centraal: thuisbatterij, zonne-energie opslaan|https://www.milieucentraal.nl/energie-besparen/zonnepanelen/thuisbatterij-zonne-energie-opslaan/ || Europese Commissie (JRC): PVGIS|https://re.jrc.ec.europa.eu/pvg_tools/en/ || Rijksoverheid: salderingsregeling|https://www.rijksoverheid.nl/themas/klimaat-milieu-en-natuur/energie-thuis/salderingsregeling
+updated: 2026-12-14
+lead: Een batterij voor zonnepanelen slaat de zonnestroom op die je overdag over hebt, zodat je die 's avonds en 's nachts zelf kunt gebruiken. Een gemiddeld systeem kost volgens de Consumentenbond € 4.000 tot € 6.000, inclusief installatie en btw. Milieu Centraal adviseert om hem niet te groot te kiezen: hij moet je avond- en nachtverbruik dekken. In de winter leveren je panelen te weinig op om de batterij te vullen. En Milieu Centraal is eerlijk over het geld: een thuisbatterij verdien je op dit moment hoogstwaarschijnlijk niet terug. In dit artikel lees je hoe het werkt en wanneer een batterij voor jou wel zinvol kan zijn.
+summary: Een batterij slaat zonnestroom op die je overdag over hebt, voor gebruik in de avond en nacht || Kies hem volgens Milieu Centraal niet te groot: hij moet je avond- en nachtverbruik dekken; meet dat met een P1-meter || In de winter leveren de panelen te weinig op om de batterij te vullen || Een gemiddelde vaste thuisbatterij kost volgens de Consumentenbond € 4.000 tot € 6.000, inclusief installatie en btw || Volgens Milieu Centraal verdien je een thuisbatterij op dit moment hoogstwaarschijnlijk niet terug; er is geen rijkssubsidie
+sources: Consumentenbond: thuisbatterij voor zonnepanelen|https://www.consumentenbond.nl/zonnepanelen/thuisbatterij || Milieu Centraal: thuisbatterij, zonne-energie opslaan|https://www.milieucentraal.nl/energie-besparen/zonnepanelen/thuisbatterij-zonne-energie-opslaan/ || Europese Commissie (JRC): PVGIS|https://re.jrc.ec.europa.eu/pvg_tools/en/ || Rijksoverheid: salderingsregeling|https://www.rijksoverheid.nl/themas/klimaat-milieu-en-natuur/energie-thuis/salderingsregeling
 ---
-"Ik heb zonnepanelen, moet ik er een batterij bij nemen?" Het is een vraag die we steeds vaker krijgen, zeker nu salderen stopt. In dit artikel leggen we eerlijk uit hoe een batterij voor zonnepanelen werkt, hoe groot hij moet zijn, wat hij in de winter doet en wat Milieu Centraal zegt over terugverdienen.
+"Ik heb zonnepanelen, moet ik er een batterij bij nemen?" Het is een vraag die we steeds vaker krijgen, zeker nu salderen stopt. In dit artikel leggen we eerlijk uit hoe een batterij voor zonnepanelen werkt, wat hij kost, hoe groot hij moet zijn, wat hij in de winter doet en wat Milieu Centraal zegt over terugverdienen.
 
 ## Hoe werkt een batterij bij zonnepanelen?
 
@@ -20,6 +21,25 @@ Milieu Centraal legt het zo uit:
 3. **Verbruik je stroom terwijl je panelen niets opleveren**, zoals 's avonds, dan gebruik je eerst de stroom uit de batterij.
 
 Zo gebruik je meer van je eigen zonnestroom. Dat wordt belangrijker nu salderen volgens de Rijksoverheid op 1 januari 2027 stopt: daarna levert stroom die je teruglevert veel minder op dan stroom die je zelf gebruikt.
+
+## Wat kost een batterij voor zonnepanelen?
+
+Volgens de Consumentenbond kost een gemiddeld systeem **tussen € 4.000 en € 6.000, inclusief installatie en btw**. Wat je precies betaalt, hangt vooral af van:
+
+- **de capaciteit** in kWh: hoeveel stroom de batterij kan opslaan;
+- **het vermogen** in kW: hoe snel hij kan laden en ontladen;
+- **de omvormer**: heb je al een hybride omvormer, of moet er een bij komen?
+- **je meterkast**: soms is er een extra groep of ander meerwerk nodig.
+
+Let bij het vergelijken goed op of een prijs **inclusief of exclusief btw** is en of de **installatie** erbij zit. Veel aanbieders noemen prijzen zonder btw. Vergelijk offertes het liefst op prijs per kWh bruikbare capaciteit. Hoe je dat doet en waaruit de prijs bestaat, lees je in [wat kost een thuisbatterij?](/artikel-thuisbatterij-prijs). Of je de btw kunt terugvragen, lees je in [btw thuisbatterij terugvragen](/artikel-btw-thuisbatterij-terugvragen).
+
+Bij Voltwijk betaal je een vaste prijs inclusief installatie:
+
+| Batterij | Prijs bij Voltwijk (excl. btw, incl. installatie) |
+|---|---|
+| 10 kWh, 5 kW | vanaf € 4.500 |
+| 16 kWh, 5 kW (1-fase) | € 5.000 |
+| 16 kWh, 8 kW (3-fase) | € 5.850 |
 
 ## Hoe groot moet de batterij zijn?
 
@@ -68,6 +88,8 @@ Milieu Centraal geeft drie tips: kies een goed geventileerde plek (een kast is d
 Wij installeren thuisbatterijen van 10 en 16 kWh met een hybride omvormer, door onze eigen monteurs en met 10 jaar fabrieksgarantie. We kijken eerst naar je verbruik en je zonnepanelen, en zeggen eerlijk of een batterij voor jou zinvol is. Een thuisbatterij kost bij Voltwijk vanaf € 4.500 excl. btw (10 kWh), met een vaste prijs inclusief installatie. Bereken in een minuut welke batterij bij je past met de [batterijcalculator](/thuisbatterij-berekenen), of lees meer op de pagina over de [thuisbatterij](/product-batterij).
 
 faq:
+Q: Wat kost een batterij voor zonnepanelen?
+A: Een gemiddeld systeem kost volgens de Consumentenbond tussen € 4.000 en € 6.000, inclusief installatie en btw. Bij Voltwijk kost een thuisbatterij vanaf € 4.500 excl. btw (10 kWh), inclusief installatie.
 Q: Hoe werkt een batterij bij zonnepanelen?
 A: Zonnestroom die je overdag over hebt, gaat naar de batterij. Is die vol, dan gaat de rest naar het net. 's Avonds en 's nachts gebruik je eerst de stroom uit de batterij.
 Q: Hoe groot moet een batterij voor zonnepanelen zijn?
