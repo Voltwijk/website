@@ -19,7 +19,7 @@ In dit artikel lees je wat een stooklijn is, hoe je hem leest en hoe je hem stap
 De stooklijn (ook wel stookcurve of weersafhankelijke regeling) koppelt twee temperaturen aan elkaar:
 
 - de **buitentemperatuur**, gemeten met een voeler buiten;
-- de **aanvoertemperatuur**: hoe warm het water is dat naar je vloerverwarming of radiatoren gaat.
+- de **aanvoertemperatuur**: hoe warm het water is dat naar je vloerverwarming of radiatoren gaat. Wat een goede aanvoertemperatuur is voor een cv-ketel of warmtepomp, lees je in [aanvoertemperatuur van je verwarming](/artikel-aanvoertemperatuur-verwarming).
 
 Het idee is eenvoudig. Als het buiten koud is, verliest je huis meer warmte en moet het verwarmingswater warmer zijn. Als het buiten zacht is, kan het water koeler. De stooklijn regelt dat automatisch.
 

@@ -80,7 +80,7 @@ P = {
     img='airco-installatie', alt='Split-unit airco, geïnstalleerd door Voltwijk',
     punten=['LG DUALCOOL split-unit, met wifi en app', 'Koelt in de zomer, verwarmt in voor- en najaar', 'Montage door F-gassen-gecertificeerde monteurs'],
     lees=[('artikel-airco-als-bijverwarming', 'Airco als bijverwarming'), ('artikel-wat-kost-een-airco-aan-stroom', 'Wat kost een airco aan stroom?'),
-          ('artikel-airco-plaatsen-regels-vergunning', 'Airco plaatsen: regels en vergunning')]),
+          ('artikel-airco-plaatsen-regels-vergunning', 'Airco plaatsen: regels en vergunning'), ('artikel-airco-onderhoud-en-f-gassen', 'Airco onderhoud en F-gassen')]),
  'warmtepomp': dict(naam='Warmtepomp', kort='warmtepomp', lid='een warmtepomp', prijs='vanaf € 8.650 excl. btw', url='/product-warmtepomp',
     img='warmtepomp-installatie', alt='Warmtepomp buitenunit, geïnstalleerd door Voltwijk',
     punten=['LG Therma V of Vaillant aroTHERM plus', 'Wij helpen je met de ISDE-subsidieaanvraag', 'Ook hybride, naast je cv-ketel'],
@@ -302,6 +302,7 @@ def ps_faq(p, stad, g):
     elif p == 'airco':
         qa.append((f'Wat kost een airco in {st}?', f'Een split-unit airco kost bij ons vanaf € 1.750 excl. btw, inclusief installatie door onze eigen monteurs. De precieze prijs hangt af van het aantal ruimtes en de afstand tussen binnen- en buitenunit.'))
         qa.append(('Heb ik een vergunning nodig voor een airco?', 'Voor een buitenunit bij een eengezinswoning meestal niet, maar er zijn regels voor geluid en plaatsing, en in een monument of beschermd stadsgezicht gelden extra regels. Bij een appartement heb je vaak toestemming van de VvE nodig. Wij kijken het vooraf voor je na.'))
+        qa.append((f'Welk onderhoud heeft een airco in {st} nodig?', 'Weinig. De filters in de binnenunit maak je zelf regelmatig schoon en de buitenunit houd je vrij van bladeren en vuil. Werk aan het koudemiddelcircuit mag volgens de EU F-gassenverordening alleen een F-gassen-gecertificeerd bedrijf doen. Een periodieke controle door een installateur is verstandig; hoe vaak hangt af van het gebruik en de garantievoorwaarden van de fabrikant.'))
     elif p == 'warmtepomp':
         qa.append((f'Wat kost een warmtepomp in {st}?', f'Een warmtepomp kost bij ons vanaf € 8.650 excl. btw, inclusief installatie. Daar gaat de ISDE-subsidie nog af (€ 2.350 tot € 3.925), die wij voor je aanvragen.'))
         qa.append(('Hybride of volledige warmtepomp?', 'Bij een goed geïsoleerde woning kan een volledige warmtepomp je cv-ketel vervangen. Bij een oudere woning is een hybride warmtepomp naast je cv-ketel vaak de beste eerste stap. In het adviesgesprek kijken we wat bij jouw huis past.'))
@@ -357,14 +358,14 @@ def ps_main(p, stad):
     gem_link = f'<a href="{gem_url(g)}">Alles over {esc(toon(g))}</a>'
     hc = PAG.get((p, stad))
     if hc and f'/installateur-{hc["slug"]}' != gem_url(g): gem_link = f'<a href="/installateur-{hc["slug"]}">Installateur in {esc(LP.label(hc))}</a>' + gem_link
-    h1 = f'{d["naam"]} in {st}'
+    h1 = f'Airco laten plaatsen in {st}' if p == 'airco' else f'{d["naam"]} in {st}'
     attrs = f' data-dienst="{esc(d["naam"])}" data-plaats="{esc(st)}" data-gemeente="{esc(toon(g))}" data-provincie="{esc(pv)}"'
     sub = {'thuisbatterij': f'Vaste prijs {eur(VANAF)} – {eur(PAKKETTEN[-1]["prijs"])} excl. btw, inclusief installatie',
            'zonnepanelen': 'Vanaf € 3.450 voor 6 panelen, inclusief installatie', 'airco': 'Vanaf € 1.750 excl. btw, inclusief installatie',
            'warmtepomp': 'Vanaf € 8.650 excl. btw, inclusief installatie · hulp bij de ISDE-subsidie'}[p]
     intro = {'thuisbatterij': f'Een thuisbatterij in {st} laten installeren? Wij plaatsen batterijen van 10 en 16 kWh met hybride omvormer, voor een vaste prijs inclusief installatie. Klaar voor het einde van het salderen op 1 januari 2027.',
              'zonnepanelen': f'Zonnepanelen in {st} laten installeren? Wij ontwerpen het systeem op maat voor jouw dak en installeren het met onze eigen monteurs, voor een vaste prijs die je vooraf weet.',
-             'airco': f'Een airco in {st} laten plaatsen? Onze split-unit koelt in de zomer en verwarmt efficiënt in voor- en najaar. Geïnstalleerd door onze eigen monteurs, voor een vaste prijs.',
+             'airco': f'Een airco-installateur in {st} nodig? Onze split-unit koelt in de zomer en verwarmt efficiënt in voor- en najaar. Onze monteurs zijn F-gassen-gecertificeerd en doen de complete montage, voor een vaste prijs inclusief installatie.',
              'warmtepomp': f'Een warmtepomp in {st}? Wij installeren lucht/water- en hybride warmtepompen, helpen je met de ISDE-subsidieaanvraag en werken met een vaste prijs vooraf.'}[p]
     punten = ''.join(f'<li>{esc(x)}</li>' for x in d['punten'])
     bat = ''
