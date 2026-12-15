@@ -1,6 +1,6 @@
 title: Hybride warmtepomp: wanneer neemt de cv-ketel het over?
 seo_title: Hybride warmtepomp: omschakeltemperatuur | Voltwijk
-description: Bij welke buitentemperatuur schakelt een hybride warmtepomp over op de cv-ketel? Wat het omschakelpunt is, waarom het verschilt en of het lager kan.
+description: Bij welke buitentemperatuur schakelt een hybride warmtepomp over op de cv-ketel? Omschakelpunt, aanvoertemperatuur en of het lager kan.
 category: Warmtepomp
 product: warmtepomp
 image: foto-12644994
@@ -37,6 +37,14 @@ Het omschakelpunt (ook wel bivalentiepunt) is de **buitentemperatuur waarbij de 
 Volgens Milieu Centraal schakelt een hybride warmtepomp vaak over naar de cv-ketel als de buitentemperatuur **onder de 4 graden** komt. Maar dat verschilt per merk en per instelling. De Consumentenbond testte zes hybride warmtepompen met de standaardinstellingen van de fabrikant. Het omschakelpunt liep daarbij uiteen van ongeveer **−6,6 tot 5,9 graden**.
 
 Ook fabrikanten zelf geven aan dat de juiste waarde afhangt van het vermogen van de warmtepomp, de temperatuur die je radiatoren nodig hebben en hoeveel warmte je huis vraagt.
+
+## Welke aanvoertemperatuur heeft een hybride warmtepomp?
+
+De aanvoertemperatuur is de temperatuur van het water dat naar je radiatoren of vloerverwarming gaat. Volgens Milieu Centraal verwarmt een warmtepomp dat water tot 30 tot 55 graden. Een cv-ketel staat vaak op 60 tot 80 graden. Hoe lager de aanvoertemperatuur, hoe zuiniger de warmtepomp werkt.
+
+Bij een hybride warmtepomp hangt de aanvoertemperatuur af van het weer. Bij zacht weer is koeler water genoeg; als het vriest, is warmer water nodig. Veel warmtepompen regelen dat met een [stooklijn](/artikel-warmtepomp-stooklijn-instellen). Is de warmtepomp niet in staat om je huis met zijn eigen watertemperatuur warm genoeg te houden, dan springt de cv-ketel bij.
+
+Wil je weten of je huis met een lage aanvoertemperatuur warm blijft? In [aanvoertemperatuur van je verwarming](/artikel-aanvoertemperatuur-verwarming) lees je hoe je dat test met je cv-ketel en welke temperatuur zuinig is.
 
 ## Kun je het omschakelpunt lager zetten?
 
@@ -81,5 +89,7 @@ Q: Hoe ziet een hybride warmtepomp eruit?
 A: Meestal een buitenunit met een ventilator tegen de gevel of op het dak, plus een kleiner binnendeel naast de cv-ketel dat alles aanstuurt. Je cv-ketel en radiatoren blijven gewoon hangen.
 Q: Waarom springt mijn cv-ketel vaak bij?
 A: Vaak omdat het huis de warmte niet goed vasthoudt of de radiatoren te klein zijn voor de lage watertemperatuur van de warmtepomp. Isoleren en betere radiatoren helpen. Ook een flinke nachtverlaging laat de cv-ketel eerder bijspringen.
+Q: Welke aanvoertemperatuur heeft een hybride warmtepomp?
+A: Volgens Milieu Centraal verwarmt een warmtepomp het verwarmingswater tot 30 tot 55 graden, terwijl een cv-ketel vaak op 60 tot 80 graden staat. Hoe lager de aanvoertemperatuur, hoe zuiniger. Bij koud weer is warmer water nodig; lukt dat de warmtepomp niet, dan springt de cv-ketel bij.
 Q: Levert een hybride warmtepomp ook warm water?
 A: Meestal niet. Bij een hybride opstelling zorgt de cv-ketel volgens Milieu Centraal voor het warme water in badkamer en keuken.
