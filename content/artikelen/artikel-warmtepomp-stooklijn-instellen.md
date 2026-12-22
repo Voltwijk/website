@@ -5,7 +5,7 @@ category: Warmtepomp
 product: warmtepomp
 image: foto-36818203
 date: 2026-10-10
-updated: 2026-11-24
+updated: 2026-12-22
 lead: De stooklijn bepaalt hoe warm het water in je verwarming wordt bij een bepaalde buitentemperatuur. Hoe lager die lijn, hoe zuiniger je warmtepomp, zolang je huis maar warm genoeg blijft. Met kleine stappen en een paar dagen geduld vind je de laagste stooklijn die bij jouw huis past.
 summary: De stooklijn koppelt de buitentemperatuur aan de aanvoertemperatuur van je verwarmingswater || Hoe lager de aanvoertemperatuur, hoe hoger het rendement; als vuistregel scheelt elke graad ongeveer 2 procent || Verlaag de stooklijn in kleine stappen en wacht steeds een paar dagen voordat je weer iets verandert || Te koud bij zacht weer? Pas het voetpunt aan. Te koud bij vorst? Pas het eindpunt aan
 sources: Remeha: hoe werkt de stooklijn?|https://kennisbank.remeha.nl/hoe-werkt-de-stooklijn-in-de-remeha-home-app/ || Resideo: weersafhankelijke regeling warmtepomp|https://www.resideo.com/nl/nl/nieuws-en-evenementen/alle-artikelen/weersafhankelijke-regeling-warmtepomp/ || Masterwatt: weersafhankelijke regeling|https://www.masterwatt.com/warmtepomp-handboek/14-2-weersafhankelijke-regeling/ || Quatt: rendement van je warmtepomp verhogen|https://www.quatt.io/waarom-quatt/hybride-warmtepomp/rendement-verhogen || Warmtepompkopen.nl: stooklijn warmtepomp uitgelegd|https://www.warmtepompkopen.nl/kennisbank/warmtepomp-stooklijn-uitleg || DeWarmte: optimale stooklijn warmtepomp|https://www.dewarmte.nl/kennisbank/optimale-stooklijnwarmtepomp/ || Daikin: uitgebreide handleiding voor de gebruiker, Daikin Altherma 3 R F|https://www.daikin.nl/content/dam/document-library/user%20reference%20guide/heat/Air%20to%20water%20heat%20pump%20low%20temperature/EHVZ-E6V,EHVZ-E9W_4PNL629094-1_User%20reference%20guide_Dutch.pdf || NIBE: handmatige instelling koelen en verwarmen|https://www.nibe.eu/download/18.776ca07716c43fb6588314/1565677786302/Handmatige_instelling_koelen_verwarmen.pdf
@@ -114,6 +114,19 @@ Nog twee tips die daarbij horen:
 - **Houd de temperatuur zo constant mogelijk.** Een flinke nachtverlaging laat de warmtepomp 's ochtends hard werken, vaak met hogere aanvoertemperaturen. Meer daarover lees je in [warmtepomp bij vorst](/artikel-warmtepomp-bij-vorst).
 - **Laat thermostaatkranen het liefst open** in de ruimtes die de warmtepomp verwarmt. Dichtgedraaide radiatoren dwingen de warmtepomp tot een hogere aanvoertemperatuur.
 
+## Wat is een adaptieve stooklijn?
+
+Bij een **adaptieve stooklijn** past de regeling de stooklijn zelf aan. Daarvoor gebruikt hij de temperatuur die je thermostaat of ruimtevoeler in de kamer meet. Blijft het binnen steeds wat te koud, dan schuift de regeling de lijn een stukje omhoog. Wordt het telkens te warm, dan gaat de lijn omlaag. Sommige fabrikanten noemen dit een zelflerende stooklijn of ruimte-invloed.
+
+Een paar dingen om op te letten:
+
+- **De thermostaat moet in een representatieve ruimte hangen**, meestal de woonkamer. Hangt hij bij een raam, in de zon of naast een andere warmtebron, dan stuurt de regeling bij op een verkeerde temperatuur.
+- **Het werkt alleen met een thermostaat of ruimtevoeler die met de warmtepomp communiceert.** Een simpele aan/uit-thermostaat geeft die informatie niet door.
+- **Aanpassen gaat geleidelijk.** De regeling heeft vaak een paar dagen nodig om de lijn goed te zetten.
+- **Controleer de uitkomst af en toe.** Een dichtgedraaide radiator of een openstaand raam kan de lijn onnodig omhoog duwen. Staat de aanvoertemperatuur hoger dan je verwacht, kijk dan eerst of alle ruimtes goed verwarmd worden.
+
+Of je warmtepomp een adaptieve stooklijn heeft en hoe je hem aanzet, staat in de handleiding van je eigen model.
+
 ## Wanneer schakel je de installateur in?
 
 Bij sommige warmtepompen zit de stooklijn in een installateursmenu, of kun je hem alleen deels via de app aanpassen. Kijk in de handleiding van je eigen warmtepomp wat je zelf mag instellen. Kom je er niet uit, of blijft je huis te koud terwijl de stooklijn al hoog staat, laat dan je installateur meekijken. Dan kan er iets anders spelen, zoals een te klein afgiftesysteem of een verkeerde voelerpositie.
@@ -139,5 +152,7 @@ Q: Wat is de ideale stooklijn voor een warmtepomp?
 A: De laagste stooklijn waarbij je huis nog comfortabel warm blijft. Die verschilt per huis: met vloerverwarming kan de lijn meestal lager dan met radiatoren.
 Q: Wat doet de helling van de stooklijn?
 A: De helling bepaalt hoeveel warmer het verwarmingswater wordt per graad dat het buiten kouder wordt. Een steilere helling geeft bij vorst warmer water. Is je huis alleen bij koud weer te koud, verhoog dan de helling een kleine stap; is het altijd iets te koud, verhoog dan het voetpunt of de afwijking.
+Q: Wat is een adaptieve stooklijn?
+A: Een stooklijn die de regeling zelf aanpast op basis van de temperatuur die de thermostaat in de kamer meet. Is het steeds te koud, dan schuift de lijn omhoog; is het te warm, dan omlaag. Daarvoor moet de thermostaat met de warmtepomp communiceren en in een representatieve ruimte hangen.
 Q: Hoe stel ik de stooklijn in bij een Daikin-warmtepomp?
 A: Daikin noemt de stooklijn de weersafhankelijke curve. Je stelt hem in met 2 punten of met helling en afwijking. Te koud bij vorst? Verhoog de helling. Altijd iets te koud? Verhoog de afwijking.
