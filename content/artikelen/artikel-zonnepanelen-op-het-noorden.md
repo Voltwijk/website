@@ -5,6 +5,7 @@ category: Zonnepanelen
 product: zonnepanelen
 image: zonnepanelen-dak
 date: 2026-11-29
+updated: 2026-12-22
 lead: Zonnepanelen op het noorden leveren minder op, maar hoeveel minder hangt vooral af van de hellingshoek. Volgens het rekenmodel PVGIS van de Europese Commissie haalt een noorddak van 15 graden in de regio Breda nog ongeveer 70% van de opbrengst van een ideaal zuiddak. Bij een steil noorddak van 45 graden is dat nog maar ongeveer 44%. Hoe vlakker het noorddak, hoe meer zin zonnepanelen hebben.
 summary: Volgens PVGIS levert een noorddak van 15 graden bij Breda ongeveer 722 kWh per kWp per jaar: zo'n 70% van een ideaal zuiddak || Bij een noorddak van 35 graden is dat ongeveer 543 kWh (53%), bij 45 graden ongeveer 457 kWh (44%) || Noordoost en noordwest doen het iets beter dan pal noord || Panelen op het noorden leveren in de winter bijna niets; het grootste deel van hun opbrengst komt in de zomer
 sources: Europese Commissie (JRC): PVGIS|https://re.jrc.ec.europa.eu/pvg_tools/en/ || Rijksoverheid: salderingsregeling|https://www.rijksoverheid.nl/themas/klimaat-milieu-en-natuur/energie-thuis/salderingsregeling
@@ -36,6 +37,16 @@ Jaaropbrengst in kWh per kWp, volgens PVGIS:
 - **De hellingshoek is bepalend.** Op een vlak noorddak van 10 tot 15 graden haal je nog zo'n 70 tot 74% van de opbrengst van een ideaal zuiddak. Op een steil noorddak van 45 graden is dat nog maar 44%.
 - **Noordoost en noordwest** doen het beter dan pal noord. Bij 35 graden halen ze ongeveer 61% van het maximum, tegen 53% op pal noord.
 - **Plat leggen is beter dan schuin naar het noorden.** Panelen die plat liggen, halen ongeveer 83%. Heb je een plat dak, leg de panelen dan nooit schuin naar het noorden.
+
+## Zonnepanelen op het noordoosten
+
+Ligt je dak op het noordoosten, dan haal je duidelijk meer dan op pal noord. Je panelen krijgen 's ochtends nog direct zonlicht. Volgens PVGIS levert een noordoostdak bij Breda:
+
+- bij 15 graden ongeveer **762 kWh per kWp** per jaar, zo'n 74% van een ideaal zuiddak;
+- bij 30 graden ongeveer **665 kWh per kWp**, zo'n 64%;
+- bij 45 graden ongeveer **576 kWh per kWp**, zo'n 56%.
+
+Voor een dak op het noordwesten zijn de cijfers bijna gelijk. Daar komt de opbrengst juist aan het eind van de middag en in de vroege avond, als je vaak meer stroom gebruikt.
 
 ## Zomer en winter
 
@@ -78,6 +89,8 @@ Q: Hebben zonnepanelen op het noorden zin?
 A: Op een vlak noorddak wel: bij 15 graden halen ze volgens PVGIS bij Breda nog ongeveer 70% van de opbrengst van een ideaal zuiddak. Op een steil noorddak van 45 graden is dat nog maar ongeveer 44%.
 Q: Hoeveel leveren zonnepanelen op het noorden op?
 A: Volgens PVGIS bij Breda ongeveer 722 kWh per kWp per jaar bij 15 graden, 543 kWh bij 35 graden en 457 kWh bij 45 graden.
+Q: Hebben zonnepanelen op het noordoosten zin?
+A: Vaak wel. Een noordoostdak van 15 graden levert volgens PVGIS bij Breda ongeveer 762 kWh per kWp per jaar, zo'n 74% van een ideaal zuiddak. Bij 45 graden is dat nog ongeveer 576 kWh, zo'n 56%.
 Q: Is noordoost of noordwest beter dan noord?
 A: Ja. Bij 35 graden levert noordoost of noordwest volgens PVGIS ongeveer 627 tot 635 kWh per kWp, tegen 543 kWh op pal noord.
 Q: Leveren zonnepanelen op het noorden in de winter iets op?
