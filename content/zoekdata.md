@@ -1,4 +1,4 @@
-# Zoekdata voltwijk.nl (2026-11-26 t/m 2026-12-24)
+# Zoekdata voltwijk.nl (2026-11-27 t/m 2026-12-25)
 
 Automatisch gemaakt door tools/gsc.py. Gebruik dit bij het kiezen van onderwerpen (zie REDACTIE.md).
 
@@ -7,12 +7,12 @@ Een artikel dat precies deze vraag beantwoordt, of een bestaande pagina die bete
 
 | zoekwoord | vertoningen | klikken | positie | pagina |
 |---|---|---|---|---|
-| gemiddelde opbrengst zonnepanelen per dag december | 70 | 45 | 8.3 | /artikel-zonnepaneel-opbrengst-winter |
-| hoeveel kwh levert een zonnepaneel per dag in de winter | 60 | 14 | 10.2 | /artikel-zonnepaneel-opbrengst-winter |
-| airco installateur | 35 | 0 | 25.6 | /product-airco |
+| gemiddelde opbrengst zonnepanelen per dag december | 72 | 47 | 8.2 | /artikel-zonnepaneel-opbrengst-winter |
+| hoeveel kwh levert een zonnepaneel per dag in de winter | 65 | 14 | 9.6 | /artikel-zonnepaneel-opbrengst-winter |
+| airco installateur | 41 | 0 | 23.0 | /product-airco |
+| basislast nacht verlagen | 4 | 0 | 21.8 | /artikel-warmtepomp-thermostaat-nachtverlaging |
 | 30 kwh thuisbatterij | 3 | 0 | 20.3 | /product-batterij |
 | aanvoertemperatuur hybride warmtepomp | 3 | 0 | 8.0 | /artikel-hybride-warmtepomp-omschakeltemperatuur |
-| basislast nacht verlagen | 3 | 0 | 24.7 | /artikel-warmtepomp-thermostaat-nachtverlaging |
 | 10kwh thuisbatterij | 2 | 0 | 8.5 | /product-batterij |
 | 30 zonnepanelen prijs | 2 | 0 | 24.5 | /product-zonnepanelen |
 | accu zonnepanelen 10kw | 2 | 0 | 21.0 | /product-batterij |
@@ -22,6 +22,7 @@ Een artikel dat precies deze vraag beantwoordt, of een bestaande pagina die bete
 | 4.500€ | 1 | 0 | 6.0 | /product-batterij |
 | 7 en 2 | 1 | 0 | 5.0 | /artikel-warmtepomp-stooklijn-instellen |
 | 8500 | 1 | 0 | 6.0 | /product-warmtepomp |
+| aanschaf warmtepomp | 1 | 0 | 9.0 | /product-warmtepomp |
 | adaptieve stooklijn | 1 | 0 | 11.0 | /artikel-warmtepomp-stooklijn-instellen |
 | adlår castra stooklijn instellen | 1 | 0 | 27.0 | /artikel-warmtepomp-stooklijn-instellen |
 | airco aanbiedingen | 1 | 0 | 11.0 | /product-airco |
@@ -46,108 +47,108 @@ Een artikel dat precies deze vraag beantwoordt, of een bestaande pagina die bete
 
 | zoekwoord | vertoningen | klikken | positie |
 |---|---|---|---|
-| airco laten installeren | 323 | 0 | 59.2 |
-| airco kopen en laten installeren | 168 | 0 | 61.7 |
-| voltwijk | 153 | 93 | 1.0 |
-| airco laten plaatsen | 116 | 0 | 67.6 |
-| airconditioning installatie | 87 | 0 | 59.9 |
-| batterij voor zonnepanelen prijs | 87 | 0 | 61.4 |
-| airco inclusief montage vlaardingen | 84 | 0 | 51.3 |
+| airco laten installeren | 350 | 0 | 58.7 |
+| airco kopen en laten installeren | 178 | 0 | 61.8 |
+| voltwijk | 148 | 91 | 1.0 |
+| airco laten plaatsen | 148 | 0 | 67.1 |
+| airconditioning installatie | 94 | 0 | 60.3 |
+| airco inclusief montage vlaardingen | 87 | 0 | 52.6 |
+| batterij voor zonnepanelen prijs | 82 | 0 | 61.4 |
+| airconditioning laten installeren | 80 | 0 | 50.4 |
 | airco vlaardingen | 75 | 0 | 49.3 |
-| airconditioning laten installeren | 75 | 0 | 50.1 |
-| batterij zonnepanelen prijs | 72 | 0 | 60.1 |
-| gemiddelde opbrengst zonnepanelen per dag december | 70 | 45 | 8.3 |
+| gemiddelde opbrengst zonnepanelen per dag december | 72 | 47 | 8.2 |
+| batterij zonnepanelen prijs | 68 | 0 | 58.0 |
 | airco | 66 | 0 | 78.2 |
-| hoeveel kwh levert een zonnepaneel per dag in de winter | 60 | 14 | 10.2 |
+| hoeveel kwh levert een zonnepaneel per dag in de winter | 65 | 14 | 9.6 |
 | airco installatie vlaardingen | 59 | 0 | 43.0 |
 | batterij voor zonnepanelen | 44 | 0 | 63.2 |
-| airco kopen vlaardingen | 39 | 0 | 55.6 |
+| airco installateur | 41 | 0 | 23.0 |
+| airco kopen vlaardingen | 40 | 0 | 56.7 |
 | airco montage vlaardingen | 39 | 0 | 81.6 |
-| batterij zonnepanelen kopen | 37 | 0 | 75.5 |
-| airco installateur | 35 | 0 | 25.6 |
+| airco met installatie | 37 | 0 | 94.7 |
 | accu voor zonnepanelen prijs | 34 | 0 | 61.2 |
 | airconditioning | 34 | 0 | 54.3 |
-| airco met installatie | 32 | 0 | 94.3 |
+| batterij zonnepanelen kopen | 34 | 0 | 76.1 |
 | airco installatie particulier | 29 | 0 | 60.7 |
-| airconditioner installatie | 27 | 0 | 48.3 |
+| airconditioner installatie | 28 | 0 | 48.4 |
+| airco wierden | 27 | 0 | 91.1 |
 | airco installatie | 26 | 0 | 69.5 |
 | airconditioning kopen den bosch | 25 | 0 | 88.4 |
-| airco wierden | 24 | 0 | 91.1 |
 | airco kopen met installatie | 23 | 0 | 84.6 |
-| 12 zonnepanelen inclusief montage | 22 | 0 | 44.2 |
-| airco kopen valkenswaard | 20 | 0 | 90.3 |
-| auto bidirectioneel laden | 20 | 0 | 78.0 |
-| 24 zonnepanelen inclusief montage | 18 | 0 | 45.7 |
-| airco laten aanleggen | 18 | 0 | 61.7 |
+| airco kopen valkenswaard | 22 | 0 | 90.5 |
+| 12 zonnepanelen inclusief montage | 21 | 0 | 44.5 |
+| airco laten aanleggen | 19 | 0 | 61.7 |
+| auto bidirectioneel laden | 19 | 0 | 78.4 |
+| 24 zonnepanelen inclusief montage | 17 | 0 | 46.2 |
 | 4 zonnepanelen inclusief montage | 17 | 0 | 45.8 |
 | airco den haag | 17 | 0 | 92.4 |
-| 18 zonnepanelen inclusief montage | 16 | 0 | 44.8 |
+| airconditioner laten installeren | 16 | 0 | 46.6 |
+| 18 zonnepanelen inclusief montage | 15 | 0 | 45.3 |
 | 4 zonnepanelen | 15 | 0 | 49.8 |
 | aanschaffen airco | 15 | 0 | 88.1 |
 | airco kopen en installeren | 15 | 0 | 87.5 |
-| airco plaatsen vlaardingen | 15 | 0 | 33.5 |
 
 ## Pagina's
 
 | pagina | vertoningen | klikken | positie |
 |---|---|---|---|
-| /artikel-warmtepomp-thermostaat-nachtverlaging | 4257 | 80 | 6.6 |
-| /artikel-warmtepomp-stooklijn-instellen | 2545 | 34 | 11.6 |
-| /installateur-breda | 1629 | 1 | 60.1 |
-| /artikel-zonnepaneel-opbrengst-winter | 1419 | 58 | 8.4 |
-| /artikel-hybride-warmtepomp-omschakeltemperatuur | 1337 | 35 | 6.0 |
-| /artikel-bidirectioneel-laden-thuis | 1096 | 2 | 68.2 |
-| /product-batterij | 1053 | 4 | 63.8 |
-| / | 898 | 112 | 48.2 |
-| /installateur-roosendaal | 735 | 1 | 60.1 |
-| /product-boiler | 725 | 5 | 39.7 |
-| /installateur-oosterhout | 697 | 2 | 50.2 |
-| /artikel-boiler-vakantie-uitzetten | 687 | 22 | 4.7 |
-| http://www.voltwijk.nl/ | 572 | 18 | 4.6 |
-| /artikel-onderhoud-warmtepomp | 378 | 0 | 56.3 |
-| /artikel-thuisbatterij-bij-sma-omvormer | 346 | 9 | 7.6 |
-| /installateur-zevenbergen | 319 | 1 | 41.1 |
+| /artikel-warmtepomp-thermostaat-nachtverlaging | 3962 | 72 | 6.7 |
+| /artikel-warmtepomp-stooklijn-instellen | 2413 | 31 | 12.4 |
+| /installateur-breda | 1646 | 1 | 60.5 |
+| /artikel-zonnepaneel-opbrengst-winter | 1440 | 58 | 8.3 |
+| /artikel-hybride-warmtepomp-omschakeltemperatuur | 1301 | 32 | 6.0 |
+| /artikel-bidirectioneel-laden-thuis | 1087 | 2 | 68.7 |
+| /product-batterij | 993 | 4 | 63.1 |
+| / | 930 | 110 | 49.8 |
+| /product-boiler | 754 | 5 | 40.5 |
+| /installateur-roosendaal | 721 | 1 | 60.0 |
+| /installateur-oosterhout | 710 | 1 | 50.8 |
+| /artikel-boiler-vakantie-uitzetten | 699 | 24 | 4.7 |
+| http://www.voltwijk.nl/ | 556 | 17 | 4.7 |
+| /artikel-thuisbatterij-bij-sma-omvormer | 351 | 10 | 8.5 |
+| /installateur-zevenbergen | 320 | 1 | 41.6 |
 | /airco-vlaardingen | 301 | 1 | 45.1 |
-| /over-ons | 276 | 11 | 4.2 |
-| /product-warmtepomp | 273 | 2 | 61.7 |
-| /reviews | 270 | 25 | 2.4 |
-| /artikel-smeltzekering-of-hoofdautomaat | 266 | 10 | 7.4 |
-| /producten | 227 | 6 | 5.1 |
-| /artikel-gasaansluiting-verwijderen | 207 | 1 | 8.5 |
-| /artikel-elektrische-boiler-vs-gas | 172 | 0 | 6.8 |
-| /werkgebied | 164 | 4 | 66.9 |
-| /artikel-welke-thuisbatterij-bij-welk-verbruik | 163 | 4 | 9.0 |
-| /artikel-van-gas-naar-inductie-koken | 156 | 1 | 5.2 |
-| /artikel-thuisbatterij-bij-goodwe-omvormer | 132 | 2 | 5.1 |
-| /artikel-boiler-ontkalken-onderhoud | 116 | 1 | 6.6 |
-| /artikel-hoofdzekering-doorgebrand | 114 | 1 | 6.7 |
-| /artikel-groep-valt-steeds-uit | 112 | 3 | 6.0 |
+| /product-warmtepomp | 282 | 2 | 61.2 |
+| /over-ons | 267 | 11 | 4.3 |
+| /reviews | 264 | 25 | 2.6 |
+| /artikel-smeltzekering-of-hoofdautomaat | 230 | 7 | 7.0 |
+| /producten | 220 | 6 | 5.2 |
+| /artikel-onderhoud-warmtepomp | 213 | 0 | 54.5 |
+| /artikel-gasaansluiting-verwijderen | 208 | 1 | 8.6 |
+| /artikel-elektrische-boiler-vs-gas | 176 | 0 | 6.9 |
+| /werkgebied | 172 | 4 | 67.6 |
+| /artikel-welke-thuisbatterij-bij-welk-verbruik | 160 | 4 | 9.1 |
+| /artikel-van-gas-naar-inductie-koken | 157 | 1 | 5.2 |
+| /artikel-thuisbatterij-bij-goodwe-omvormer | 127 | 2 | 5.0 |
+| /artikel-groep-valt-steeds-uit | 116 | 3 | 6.1 |
+| /artikel-boiler-ontkalken-onderhoud | 114 | 1 | 6.6 |
+| /artikel-hoofdzekering-doorgebrand | 109 | 1 | 6.7 |
 | /artikel-airco-als-bijverwarming | 96 | 0 | 65.2 |
-| /artikel-boiler-vervangen-kosten | 86 | 0 | 6.5 |
-| /contact | 77 | 7 | 2.0 |
-| /veelgestelde-vragen | 70 | 1 | 3.5 |
-| /artikel-warmtepomp-moduleren | 64 | 5 | 3.6 |
-| /artikel-rookmelder-meterkast | 56 | 3 | 3.9 |
-| /artikel-zonnepanelen-hellingshoek-orientatie | 56 | 2 | 18.1 |
-| /artikel-zonnepanelen-prijs | 54 | 1 | 24.2 |
-| /artikel-zonnepaneel-opbrengst-winter#waarom-leveren-zonnepanelen-in-de-winter-zo-weinig-op | 51 | 18 | 3.2 |
-| /artikel-zonnepaneel-opbrengst-winter#hoeveel-kwh-is-dat-per-dag | 50 | 17 | 3.2 |
-| /artikel-zonnepaneel-opbrengst-winter#wat-zegt-pvgis-voor-west-brabant | 49 | 17 | 2.9 |
+| /artikel-boiler-vervangen-kosten | 87 | 0 | 6.5 |
+| /contact | 80 | 7 | 2.0 |
+| /veelgestelde-vragen | 68 | 1 | 3.6 |
+| /artikel-warmtepomp-moduleren | 63 | 5 | 3.8 |
+| /artikel-zonnepanelen-prijs | 56 | 1 | 24.2 |
+| /artikel-zonnepaneel-opbrengst-winter#waarom-leveren-zonnepanelen-in-de-winter-zo-weinig-op | 55 | 20 | 3.2 |
+| /artikel-zonnepaneel-opbrengst-winter#hoeveel-kwh-is-dat-per-dag | 54 | 19 | 3.2 |
+| /artikel-zonnepaneel-opbrengst-winter#wat-zegt-pvgis-voor-west-brabant | 53 | 19 | 2.9 |
+| /artikel-zonnepanelen-hellingshoek-orientatie | 50 | 2 | 19.5 |
+| /artikel-rookmelder-meterkast | 46 | 2 | 4.0 |
 | /artikel-airco-plaatsen-regels-vergunning | 43 | 0 | 8.0 |
-| /airco-den-haag | 39 | 0 | 85.6 |
-| /airco-roosendaal | 37 | 0 | 51.5 |
-| /privacybeleid | 36 | 4 | 6.4 |
+| /airco-den-haag | 40 | 0 | 83.7 |
+| /artikel-6-zonnepanelen | 37 | 0 | 28.1 |
 | /artikel-zonnepanelen-op-het-noorden | 36 | 1 | 15.7 |
-| /artikel-6-zonnepanelen | 36 | 0 | 28.8 |
-| /artikel-garantie-thuisbatterij-warmtepomp | 35 | 0 | 44.7 |
-| /artikel-thuisbatterij-bij-fronius-omvormer | 33 | 1 | 5.9 |
-| /artikel-terugleverkosten-per-leverancier | 31 | 0 | 6.6 |
-| /airco-barendrecht | 30 | 0 | 52.6 |
-| /artikel-aardlekschakelaar-slaat-af | 30 | 0 | 6.8 |
-| /artikel-zonnepaneel-opbrengst-winter#hoeveel-levert-een-zonnepaneel-in-de-winter-per-maand | 29 | 10 | 3.7 |
+| /privacybeleid | 35 | 4 | 6.2 |
+| /artikel-aanvoertemperatuur-verwarming | 33 | 1 | 6.9 |
+| /artikel-zonnepaneel-opbrengst-winter#hoeveel-levert-een-zonnepaneel-in-de-winter-per-maand | 32 | 11 | 3.8 |
+| /artikel-zonnepaneel-opbrengst-winter#wat-betekent-de-lage-winteropbrengst-voor-jou | 31 | 8 | 3.8 |
+| /artikel-thuisbatterij-bij-fronius-omvormer | 30 | 1 | 6.0 |
+| /artikel-douche-wtw | 30 | 0 | 6.1 |
+| /artikel-terugleverkosten-per-leverancier | 30 | 0 | 6.6 |
 | /airco-den-bosch | 29 | 0 | 88.6 |
-| /artikel-glas-glas-zonnepanelen | 29 | 0 | 16.9 |
-| /artikel-zonnepaneel-opbrengst-winter#wat-betekent-de-lage-winteropbrengst-voor-jou | 28 | 7 | 3.7 |
-| /inzichten | 28 | 4 | 10.6 |
-| /artikel-douche-wtw | 28 | 0 | 6.0 |
+| /artikel-aardlekschakelaar-slaat-af | 29 | 0 | 7.0 |
+| /airco-roosendaal | 28 | 0 | 50.8 |
+| /inzichten | 27 | 4 | 12.6 |
 | /artikel-stroomstoring-zonnepanelen-thuisbatterij | 27 | 1 | 5.7 |
+| /artikel-glas-glas-zonnepanelen | 26 | 0 | 16.2 |
+| /artikel-garantie-thuisbatterij-warmtepomp | 25 | 0 | 42.1 |
